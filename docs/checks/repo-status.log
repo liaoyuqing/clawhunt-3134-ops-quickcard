@@ -1,6 +1,7 @@
-匿名可读实测 raw.githubusercontent.com （以 HEAD 短 sha 13e52e8 固定版本拉取）
+匿名可读实测 raw.githubusercontent.com（分支 main）
 README.md -> HTTP 200 3168 bytes
 scripts/verify.py -> HTTP 200 3988 bytes
 dist/ops-quickcard-A4.pdf -> HTTP 200 174777 bytes
 source/ops-quickcard.docx -> HTTP 200 38934 bytes
-结论：4 个关键文件均可匿名读取（HTTP 200），仓库公开可访问。
+docs/checks/verify-run.log -> HTTP 200 906 bytes
+结论：以上关键文件匿名 HTTP 200，仓库公开可读。
