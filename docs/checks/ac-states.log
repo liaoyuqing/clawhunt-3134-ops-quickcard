@@ -1,4 +1,4 @@
-AC | 检查项 | 期望值 | 实测值 | 证据文件
+AC编号 | 状态项 | 期望值 | 实测值 | 证据文件
 AC-1 | 正面检查清单项数 | 20 | 20 | docs/checks/verify-run.log（front_checklist_items PASS）
 AC-1 | 正面分组数 | 4 | 4 | docs/checks/verify-run.log（front_groups PASS）
 AC-2 | 复盘必填指标项数 | 6 | 6 | docs/checks/verify-run.log（review_metrics PASS）
@@ -6,7 +6,7 @@ AC-2 | 会后48小时事项数 | 4 | 4 | docs/checks/verify-run.log（followup_4
 AC-2 | 签到异常处理条数 | 5 | 5 | docs/checks/verify-run.log（signin_exception_items PASS）
 AC-3 | 正文字号（docx源） | >=9pt | 9.0pt | docs/checks/verify-run.log（docx_min_font_pt PASS）
 AC-3 | 正文字号（PDF渲染） | >=9pt | 9.0pt | docs/checks/verify-run.log（pdf_min_font_pt PASS）
-AC-4 | PDF 页数与面 | A4双面=2页 | 2页 | docs/checks/verify-run.log（pdf_pages PASS）
-AC-5 | 禁词扫描命中 | 0 | 0 | docs/checks/scan.log
-AC-6 | 私有地址/密钥/40位sha命中 | 0 | 0 | docs/checks/scan.log
-AC-7 | 匿名可读仓库文件 | HTTP 200 | 见 repo-status.log | docs/checks/repo-status.log
+AC-4 | PDF 页数与面（A4双面） | 2页 | 2页 | docs/checks/verify-run.log（pdf_pages PASS）
+AC-5 | 禁词扫描命中 | 0 | 0 | docs/checks/scan.log（SCAN_OK）
+AC-6 | 私有地址/密钥/40位sha命中 | 0 | 0 | docs/checks/scan.log（SCAN_OK）
+AC-7 | 匿名可读仓库关键文件 | HTTP 200 | 200/200/200/200 | docs/checks/repo-status.log
